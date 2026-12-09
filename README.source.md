@@ -18,14 +18,14 @@
 
 /* ---------- Hero ---------- */
 .hero { position: relative; height: 300px; }
-.hero__text { position: relative; z-index: 2; max-width: 420px; padding-top: 58px; }
-.hero h1 { margin: 0 0 0 -.04em; color: var(--ink); font: 800 76px/.9 var(--font-mono); letter-spacing: -.07em; white-space: nowrap; }
+.hero__text { position: relative; z-index: 2; max-width: 480px; padding-top: 62px; }
+.hero h1 { margin: 0 0 0 -.04em; color: var(--ink); font: 800 84px/.9 var(--font-mono); letter-spacing: -.07em; white-space: nowrap; }
 .hero h1::after { content: ""; display: inline-block; width: .5em; height: .78em; margin-left: .08em; background: var(--a); vertical-align: -.06em; }
 .hero p { margin: 22px 0 0; color: var(--ink); font: 500 23px/1.3 var(--font-text); letter-spacing: -.01em; }
 .hero p mark { --c: var(--b); }
-.hero__art { position: absolute; z-index: 1; right: 0; top: 14px; width: 352px; height: 272px; border-radius: 22px;
+.hero__art { position: absolute; z-index: 1; right: 0; top: 14px; width: 336px; height: 272px; border-radius: 22px;
              background: color-mix(in oklab, var(--a) 20%, var(--ground)); }
-.bar { position: absolute; left: 26px; right: 22px; top: 38px; display: grid; grid-template-columns: 1fr 1fr; gap: 22px 18px; }
+.bar { position: absolute; left: 22px; right: 14px; top: 38px; display: grid; grid-template-columns: 1fr 1fr; gap: 22px 18px; }
 .bar div { display: flex; align-items: center; gap: 12px; }
 .bar .k { min-width: 58px; height: 50px; font-size: 21px; border-radius: 11px; border-bottom-width: 5px; }
 .bar span { color: var(--ink); font: 600 15px/1.2 var(--font-text); white-space: nowrap; }
@@ -88,7 +88,7 @@
 <div class="hero">
 <div class="hero__text">
 <h1>ultranano</h1>
-<p>An incredibly minimal terminal text editor, inspired by nano.<br>You have never tried one <mark>this light</mark> before.</p>
+<p>A <mark>tiny</mark> terminal text editor, inspired by nano.</p>
 </div>
 <div class="hero__art" aria-hidden="true">
 <div class="bar">
@@ -104,8 +104,6 @@
 
 <!-- rpp:live -->
 **[Install](#install)** · [Usage](#usage) · [Features](#features) · [Keybindings](#keybindings) · [Uninstall](#uninstall)
-
-![Made with VHS](https://vhs.charm.sh/vhs-4GvO2F0mv1ifSWrBoOidRz.gif)
 <!-- /rpp:live -->
 
 <!-- rpp:slice id="install" anchor="install" -->
@@ -116,6 +114,8 @@
 ```bash
 curl -sSf https://raw.githubusercontent.com/stackwill/ultranano/refs/heads/main/install.sh | bash
 ```
+
+![Made with VHS](https://vhs.charm.sh/vhs-4GvO2F0mv1ifSWrBoOidRz.gif)
 <!-- /rpp:live -->
 
 <!-- rpp:slice id="usage" anchor="usage" -->
